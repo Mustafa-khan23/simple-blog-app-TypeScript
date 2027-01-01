@@ -1,0 +1,9 @@
+USE blogify;
+
+CREATE TABLE IF NOT EXISTS user(
+    id INT PRIMARY KEY,
+    name VARCHAR(30) NOT NULL,
+    emailId VARCHAR(30) UNIQUE
+);
+
+SELECT * FROM user;
