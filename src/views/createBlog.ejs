@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create | Blogify</title>
+    <link rel="stylesheet" href="/style/style.css" />
+  </head>
+  <body>
+    <%- include("partials/navbar.ejs") %>
+
+    <main class="page-shell">
+      <section class="form-card">
+        <p class="eyebrow">New post</p>
+        <h2>Create a blog</h2>
+
+        <form action="/create" method="POST" class="form-panel">
+          <div class="field">
+            <label for="username">Author</label>
+            <input
+              id="username"
+              type="text"
+              placeholder="Enter author name"
+              name="username"
+              aria-label="Author name"
+            />
+          </div>
+
+          <div class="field">
+            <label for="title">Blog title</label>
+            <input
+              id="title"
+              type="text"
+              placeholder="Title of the blog"
+              name="title"
+              aria-label="Blog title"
+            />
+          </div>
+
+          <div class="field">
+            <label for="blogContent">Content</label>
+            <textarea
+              id="blogContent"
+              placeholder="Write your blog content here..."
+              name="blogContent"
+              aria-label="Blog content"
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Publish</button>
+            <a href="/blogs" class="btn btn-secondary">View all blogs</a>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
